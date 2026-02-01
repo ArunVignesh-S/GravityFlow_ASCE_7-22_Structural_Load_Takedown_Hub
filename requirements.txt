@@ -1,0 +1,21 @@
+# Gravity Load Takedown Engine
+# Python Dependencies
+
+# Geometry calculations
+shapely>=2.0.0
+
+# Interactive visualizations
+plotly>=5.18.0
+
+# Web UI framework
+streamlit>=1.30.0
+
+# Data manipulation
+pandas>=2.1.0
+
+# Excel export
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Numerical operations
+numpy>=1.26.0
